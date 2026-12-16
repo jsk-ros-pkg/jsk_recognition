@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>jsk_camera_calibration</name>
+  <version>2.0.1</version>
+  <description>RGB-D camera extrinsics from robot meshes and an interactive RViz editor for ROS 2.</description>
+  <maintainer email="choi@jsk.imi.i.u-tokyo.ac.jp">Junyoung Choi</maintainer>
+  <license>BSD-3-Clause</license>
+  <url type="repository">https://github.com/jsk-ros-pkg/jsk_recognition</url>
+  <url type="bugtracker">https://github.com/jsk-ros-pkg/jsk_recognition/issues</url>
+
+  <buildtool_depend condition="$ROS_VERSION != 2">catkin</buildtool_depend>
+  <buildtool_depend condition="$ROS_VERSION == 2">ament_cmake</buildtool_depend>
+  <buildtool_depend condition="$ROS_VERSION == 2">ament_cmake_python</buildtool_depend>
+
+  <exec_depend condition="$ROS_VERSION == 2">action_msgs</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">ament_index_python</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">geometry_msgs</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">interactive_markers</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">launch</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">launch_ros</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">moveit_msgs</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">python3-numpy</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">python3-scipy</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">python3-yaml</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">rcl_interfaces</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">rclpy</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">robot_state_publisher</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">rviz2</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">sensor_msgs</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">sensor_msgs_py</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">std_msgs</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">tf2_ros_py</exec_depend>
+  <exec_depend condition="$ROS_VERSION == 2">visualization_msgs</exec_depend>
+
+  <test_depend condition="$ROS_VERSION == 2">ament_cmake_pytest</test_depend>
+  <test_depend condition="$ROS_VERSION == 2">python3-pytest</test_depend>
+  <export>
+    <build_type condition="$ROS_VERSION != 2">catkin</build_type>
+    <build_type condition="$ROS_VERSION == 2">ament_cmake</build_type>
+  </export>
+</package>

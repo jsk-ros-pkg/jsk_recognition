@@ -1,0 +1,60 @@
+# Unitree G1 with Inspire hands and the standing-height MoveIt joint.
+robot_description_file: package://g1_hardware/config/g1_29dof_rev_1_0_with_inspire_dfq.urdf
+model_links:
+  - '^(left|right)_elbow_link$'
+  - '^(left|right)_wrist_(roll|pitch|yaw)_link$'
+  - '^[LR]_hand_base_link$'
+
+# Send one goal for both arms, waist and height. The controller holds
+# omitted joints at their measured values. Units are radians and metres.
+group: both_arms_with_waist
+joints:
+  - waist_yaw_joint
+  - waist_roll_joint
+  - waist_pitch_joint
+  - left_shoulder_pitch_joint
+  - left_shoulder_roll_joint
+  - left_shoulder_yaw_joint
+  - left_elbow_joint
+  - left_wrist_roll_joint
+  - left_wrist_pitch_joint
+  - left_wrist_yaw_joint
+  - right_shoulder_pitch_joint
+  - right_shoulder_roll_joint
+  - right_shoulder_yaw_joint
+  - right_elbow_joint
+  - right_wrist_roll_joint
+  - right_wrist_pitch_joint
+  - right_wrist_yaw_joint
+  - pelvis_height_joint
+
+# Each row follows the joint order above. Keep pelvis_height_joint at zero.
+start_pose: [0, 0, 0,
+    0.0000, 0.2618, 0.0000, 0.0000, -0.2618, 0.0000, 0.0000,
+    0.0000, -0.2618, 0.0000, 0.0000, 0.2618, 0.0000, 0.0000,
+    0]
+poses:
+  straight: [0, 0, 0,
+    -0.5400, 0.0900, 0.1480, -0.4430, -0.0980, 1.2300, 0.0510,
+    -0.5400, -0.0900, -0.1480, -0.4430, 0.0980, 1.2300, -0.0510,
+    0]
+  spread: [0, 0, 0,
+    -0.4150, 0.4020, 0.3100, -0.2900, -0.2140, 1.1620, -0.2570,
+    -0.4150, -0.4020, -0.3100, -0.2900, 0.2140, 1.1620, 0.2570,
+    0]
+  raised: [0, 0, 0,
+    -0.8550, 0.1290, 0.2050, -0.5470, -0.1080, 1.2830, 0.0550,
+    -0.8550, -0.1290, -0.2050, -0.5470, 0.1080, 1.2830, -0.0550,
+    0]
+  left_high: [0, 0, 0,
+    -0.8550, 0.1290, 0.2050, -0.5470, -0.1080, 1.2830, 0.0550,
+    -0.4380, -0.0720, -0.1080, -0.1420, 0.0760, 1.0940, -0.0370,
+    0]
+  right_high: [0, 0, 0,
+    -0.4380, 0.0720, 0.1080, -0.1420, -0.0760, 1.0940, 0.0370,
+    -0.8550, -0.1290, -0.2050, -0.5470, 0.1080, 1.2830, -0.0550,
+    0]
+  lowered: [0, 0, 0,
+    -0.4380, 0.0720, 0.1080, -0.1420, -0.0760, 1.0940, 0.0370,
+    -0.4380, -0.0720, -0.1080, -0.1420, 0.0760, 1.0940, -0.0370,
+    0]

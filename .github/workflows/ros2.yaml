@@ -21,7 +21,7 @@ jobs:
       # them as well. Add a package here once it builds on ROS 2.
       - name: Skip the packages of ROS 1 only
         env:
-          ROS2_PACKAGES: jsk_recognition_msgs jsk_recognition_utils
+          ROS2_PACKAGES: jsk_recognition_msgs jsk_recognition_utils jsk_camera_calibration
         run: |
           # every directory, not only the ones with a package.xml: newer colcon (lyrical, rolling) also
           # builds plain CMake projects such as cr_calibration

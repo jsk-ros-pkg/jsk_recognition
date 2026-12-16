@@ -36,6 +36,7 @@ The code is open source, and `available on github`_.
 
    checkerboard_detector/index
    imagesift/index
+   jsk_camera_calibration/index
    jsk_perception/index
    jsk_pcl_ros/index
    jsk_pcl_ros_utils/index
